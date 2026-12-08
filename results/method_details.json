@@ -1,0 +1,20 @@
+{
+  "apriori": {
+    "transactions": 382289,
+    "excluded": 432,
+    "fatal_baseline": 0.0575847068579007,
+    "min_support": 0.005,
+    "rules": 22
+  },
+  "dbscan": {
+    "year": 2025,
+    "eps_metres": 200,
+    "min_samples": 10,
+    "latest_year_accidents": 55093,
+    "overseas_or_unknown_department": 3256,
+    "invalid_metropolitan_coordinates": 1,
+    "points": 51836,
+    "noise": 48031,
+    "clusters": 197
+  }
+}

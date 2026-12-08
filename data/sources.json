@@ -1,0 +1,128 @@
+[
+  {
+    "year": 2019,
+    "table": "characteristics",
+    "title": "caracteristiques-2019.csv",
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104400/caracteristiques-2019.csv"
+  },
+  {
+    "year": 2019,
+    "table": "vehicles",
+    "title": "vehicules-2019.csv",
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104310/vehicules-2019.csv"
+  },
+  {
+    "year": 2019,
+    "table": "users",
+    "title": "usagers-2019.csv",
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104232/usagers-2019.csv"
+  },
+  {
+    "year": 2020,
+    "table": "characteristics",
+    "title": "caracteristiques-2020.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111202/caracteristiques-2020.csv"
+  },
+  {
+    "year": 2020,
+    "table": "vehicles",
+    "title": "vehicules-2020.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111722/vehicules-2020.csv"
+  },
+  {
+    "year": 2020,
+    "table": "users",
+    "title": "usagers-2020.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111817/usagers-2020.csv"
+  },
+  {
+    "year": 2021,
+    "table": "characteristics",
+    "title": "carcteristiques-2021.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113743/carcteristiques-2021.csv"
+  },
+  {
+    "year": 2021,
+    "table": "vehicles",
+    "title": "vehicules-2021.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113925/vehicules-2021.csv"
+  },
+  {
+    "year": 2021,
+    "table": "users",
+    "title": "usagers-2021.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2022/20231009-140337/usagers-2021.csv"
+  },
+  {
+    "year": 2022,
+    "table": "characteristics",
+    "title": "carcteristiques-2022.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-093927/carcteristiques-2022.csv"
+  },
+  {
+    "year": 2022,
+    "table": "vehicles",
+    "title": "vehicules-2022.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-094147/vehicules-2022.csv"
+  },
+  {
+    "year": 2022,
+    "table": "users",
+    "title": "usagers-2022.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-094229/usagers-2022.csv"
+  },
+  {
+    "year": 2023,
+    "table": "characteristics",
+    "title": "caract-2023.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241028-103125/caract-2023.csv"
+  },
+  {
+    "year": 2023,
+    "table": "vehicles",
+    "title": "vehicules-2023.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241023-153253/vehicules-2023.csv"
+  },
+  {
+    "year": 2023,
+    "table": "users",
+    "title": "usagers-2023.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241023-153328/usagers-2023.csv"
+  },
+  {
+    "year": 2024,
+    "table": "characteristics",
+    "title": "Caract_2024.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115900/caract-2024.csv"
+  },
+  {
+    "year": 2024,
+    "table": "vehicles",
+    "title": "Vehicules_2024.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251107-100240/vehicules-2024.csv"
+  },
+  {
+    "year": 2024,
+    "table": "users",
+    "title": "Usagers_2024.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115506/usagers-2024.csv"
+  },
+  {
+    "year": 2025,
+    "table": "characteristics",
+    "title": "Caract_2025.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141517/caract-2025.csv"
+  },
+  {
+    "year": 2025,
+    "table": "vehicles",
+    "title": "Vehicules_2025.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261201-160555/vehicules-2025.csv"
+  },
+  {
+    "year": 2025,
+    "table": "users",
+    "title": "Usagers_2025.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141441/usagers-2025.csv"
+  }
+]

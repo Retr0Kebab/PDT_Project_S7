@@ -1,0 +1,7 @@
+check,count
+Accidents retained,382721
+Recorded fatal accidents,22021
+Incomplete severity without a known death,404
+Invalid or missing time,0
+Missing latitude or longitude,0
+Unknown vehicle type,1823

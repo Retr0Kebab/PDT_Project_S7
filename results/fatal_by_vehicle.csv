@@ -1,0 +1,19 @@
+vehicle_type,recorded_accidents,fatal_accidents
+Passenger car,288315,15355
+Motorcycle / scooter,82419,4405
+Heavy goods vehicle,17326,2565
+Light goods vehicle,43198,2423
+Bicycle,34680,1428
+Moped,40398,1017
+Bus / coach,5636,339
+Agricultural tractor,1740,320
+Powered personal mobility,13958,261
+Electric bicycle,4228,204
+Train / tram,1066,172
+Microcar,3579,164
+Quad,1310,134
+Motor tricycle,3937,118
+Unknown / unmapped,1812,85
+Other vehicle,2636,81
+Special vehicle,606,61
+Unpowered personal mobility,1323,15
