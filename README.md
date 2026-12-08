@@ -9,7 +9,6 @@ Programming for Data Science final project. We study 382,721 reported injury acc
 
 - [Executed notebook](Mohanasundaram_notebook.ipynb): data exploration, KDD decisions, functions, four indicators and results.
 - [Dashboard](Mohanasundaram_dashboard.html): download and open locally in a browser. It works offline. GitHub's file preview does not execute the charts.
-- [Presentation](Mohanasundaram_slides.pdf): seven slides for the five-minute presentation.
 - `data/`: 21 original CSV tables compressed with gzip, source URLs and the official field dictionary.
 - `results/`: column summaries, source hashes, cleaning audit and all indicator results.
 
@@ -22,7 +21,7 @@ python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-Open `Mohanasundaram_notebook.ipynb`, select `.venv\Scripts\python.exe` as the kernel and choose **Run All**. Run from the repository root. The final cell calls `main()`, which runs every project function, displays the dashboard and regenerates the results, HTML and PDF slides. The included raw files allow offline execution. Missing raw files are downloaded using `data/sources.json`.
+Open `Mohanasundaram_notebook.ipynb`, select `.venv\Scripts\python.exe` as the kernel and choose **Run All**. Run from the repository root. The final cell calls `main()`, which runs every project function, displays the dashboard and regenerates the results and the HTML dashboard. The included raw files allow offline execution. Missing raw files are downloaded using `data/sources.json`.
 
 The notebook stores the executed outputs. If the editor blocks embedded JavaScript, trust the notebook after reviewing it or open the standalone dashboard. No web server is required.
 
@@ -50,8 +49,8 @@ Reported accidents do not represent every road incident. Counts have no traffic-
 
 ## Verification and presentation
 
-The complete notebook was executed successfully. Checks covered notebook validity, execution errors, accident totals, rule confidence/lift arithmetic and spatial count reconciliation. The dashboard rendered all four charts in headless Chrome with no JavaScript errors; chart zoom and a 390-pixel viewport were checked. The slides contain seven readable-text PDF pages.
+The complete notebook was executed successfully. Checks covered notebook validity, execution errors, accident totals, rule confidence/lift arithmetic and spatial count reconciliation. The dashboard rendered all four charts in headless Chrome with no JavaScript errors; chart zoom and a 390-pixel viewport were checked.
 
 The project rubric takes priority over conflicting style preferences. Every function includes code comments describing its purpose, inputs and outputs. Key processing lines are also commented, and the Markdown cells explain the indicators and data decisions.
 
-For the demo, run all notebook cells, inspect the displayed results and open the dashboard. Each member should be able to explain accident-level joins, support/confidence/lift, chronological holdout evaluation and DBSCAN parameters. All members must attend the presentation. Upload the notebook, slides and dashboard to DVLC before the final lab; the live presentation and DVLC upload remain team actions.
+For the demo, run all notebook cells, inspect the displayed results and open the dashboard. Each member should be able to explain accident-level joins, support/confidence/lift, chronological holdout evaluation and DBSCAN parameters. All members must attend the presentation. Upload the notebook and dashboard to DVLC before the final lab; the live presentation and DVLC upload remain team actions.
